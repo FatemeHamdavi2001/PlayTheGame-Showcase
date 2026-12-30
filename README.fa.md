@@ -5,7 +5,7 @@
 <div align="center">
 
 <a href="./README.md"><img alt="English" src="https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7%20English-View-6e7781?style=for-the-badge" /></a>
-<a href="./README.fa.md"><img alt="فارسی (فعلی)" src="https://img.shields.io/badge/%F0%9F%87%AE%F0%87%B7%20%D9%81%D8%A7%D8%B1%D8%B3%DB%8C-Current-26A5E4?style=for-the-badge" /></a>
+<a href="./README.fa.md"><img alt="فارسی (فعلی)" src="https://img.shields.io/badge/Persian-Current-26A5E4?style=for-the-badge" /></a>
 
 </div>
 
