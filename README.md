@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="Play The Game" width="100%">
+</p>
+
 <div align="center">
 
 <a href="./README.md"><img alt="English (current)" src="https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7%20English-Current-26A5E4?style=for-the-badge" /></a>
