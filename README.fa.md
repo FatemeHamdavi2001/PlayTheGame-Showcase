@@ -75,3 +75,11 @@
 > **نکته:** کد منبع و بانک سؤال‌ها خصوصی نگه داشته می‌شوند. این ریپو ویترین عمومی پلی د گیم است.
 
 </div>
+
+## تصاویر
+
+![خانه](assets/screenshot-home.jpg)
+
+![تمرین آزاد](assets/screenshot-free-play.jpg)
+
+![پروفایل](assets/screenshot-profile.jpg)
