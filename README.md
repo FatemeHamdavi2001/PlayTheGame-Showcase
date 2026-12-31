@@ -35,6 +35,8 @@ Built for the Computer Science Student Association of Malayer University
 
 ## Games
 
+Free play has 24 practice games in total. A few examples:
+
 | Game | What players do |
 |---|---|
 | **Predict the Output** | Read a short program and choose what it prints |
@@ -51,6 +53,9 @@ Built for the Computer Science Student Association of Malayer University
 | **Free play practice** | Practice mode that stays separate from contests |
 | **Separate question banks** | Practice and contest questions come from different banks, so contest answers never appear in practice |
 | **Admin control** | Stages, games, order, time, language, and difficulty are controlled by the admin |
+| **Advanced admin analytics** | Read-only activity stats, per-game and per-player reports, and CSV exports in the admin panel |
+| **Seen question memory** | Practice avoids repeating questions a player has already seen |
+| **Badges** | Players earn badges for wins, streaks, and clean rounds |
 | **Made for students** | Built for the Computer Science Student Association of Malayer University |
 
 ## Tech Stack
