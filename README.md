@@ -71,3 +71,11 @@ Free play has 24 practice games in total. A few examples:
 Built by **Fateme Hamdavi**, Computer Science student at Malayer University · GitHub: [@FatemeHamdavi2001](https://github.com/FatemeHamdavi2001)
 
 > **Note:** The source code and question banks are kept private. This repository is the public showcase of Play The Game.
+
+## Screenshots
+
+![Home](assets/screenshot-home.jpg)
+
+![Free Play](assets/screenshot-free-play.jpg)
+
+![Profile](assets/screenshot-profile.jpg)
